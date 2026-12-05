@@ -185,7 +185,7 @@ impl MiniMap {
 
 impl Mod for MiniMap {
     fn init() -> Result<(Self, Registration), String> {
-        input::register_key(KEY, "Minimap", "key.keyboard.m")?;
+        input::register_key(KEY, "Minimap", "key.keyboard.n")?;
         let cfg = load();
         let map = MiniMap {
             shown: stored(&cfg, "shown", u32::from(D_SHOWN), 1) == 1,
